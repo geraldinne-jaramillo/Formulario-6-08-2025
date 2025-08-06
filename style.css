@@ -1,0 +1,29 @@
+body {
+    background-color: rgb(167, 228, 228);
+}
+
+.Formulario {
+    display: flex;
+    flex-wrap: wrap;
+    width: 200px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.Botones{
+padding: 5px;
+margin-top: 10px;
+}
+
+.boton {
+    background-color: rgb(166, 166, 222);
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+}
+
+
